@@ -1,0 +1,54 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Desa Kotabunan</title>
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<header>
+<div class="logo">Desa Kotabunan</div>
+<nav>
+<ul>
+<li>Beranda</li>
+<li>Desa
+<ul class="submenu">
+<li>Sejarah</li><li>Visi & Misi</li>
+</ul>
+</li>
+<li>Lembaga</li>
+<li>Potensi Wisata</li>
+<li>Kabar</li>
+<li>Dokumentasi</li>
+<li>AI Bansos</li>
+<li>Kontak</li>
+</ul>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Smart Village Desa Kotabunan</h1>
+<p>Demo Landing Page berbasis Python & Django</p>
+</section>
+
+<section class="cards">
+<div class="card"><canvas id="p1"></canvas><h3>Jumlah Penduduk</h3></div>
+<div class="card"><canvas id="p2"></canvas><h3>Kelahiran</h3></div>
+<div class="card"><canvas id="p3"></canvas><h3>Kematian</h3></div>
+<div class="card"><canvas id="p4"></canvas><h3>Penerima Bansos</h3></div>
+<div class="card"><canvas id="p5"></canvas><h3>Pendidikan</h3></div>
+</section>
+
+<footer>© Demo Smart Village Desa Kotabunan</footer>
+
+<script>
+new Chart(document.getElementById('p1'),{type:'doughnut',data:{labels:['L','P'],datasets:[{data:[3200,3100]}]}});
+new Chart(document.getElementById('p2'),{type:'bar',data:{labels:['2022','2023','2024','2025'],datasets:[{label:'Lahir',data:[42,51,46,54]}]}});
+new Chart(document.getElementById('p3'),{type:'line',data:{labels:['2022','2023','2024','2025'],datasets:[{label:'Meninggal',data:[12,15,10,14]}]}});
+new Chart(document.getElementById('p4'),{type:'pie',data:{labels:['Menerima','Tidak'],datasets:[{data:[320,780]}]}});
+new Chart(document.getElementById('p5'),{type:'bar',data:{labels:['SD','SMP','SMA','D3','S1'],datasets:[{label:'Lulusan',data:[1200,900,700,250,180]}]}});
+</script>
+</body></html>
